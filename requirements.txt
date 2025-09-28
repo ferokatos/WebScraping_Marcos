@@ -2,4 +2,3 @@ pandas
 tabulate
 requests
 bs4
-os
