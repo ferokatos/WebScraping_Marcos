@@ -3,4 +3,4 @@
 3.Quem: Allan Gabriel de Holanda Paz,Enrique Echazarra da Silva,Cristian Barbosa Brandão.
 4.Onde: Windows/Linux.
 5.Quando: Quando necessário a busca por um jogo de qualidade.
-6.Como: o usuário, poderá clonar o repositório, e instalar as depências(pandas,bs4,requests).
+6.Como: o usuário, poderá clonar o repositório, e instalar as depências(pandas,bs4,requests,tabulate).
